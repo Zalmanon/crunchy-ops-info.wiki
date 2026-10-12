@@ -9,5 +9,5 @@ No third-party user accounts are supported.</p>
 Google Drive account and local systems.</p>
 <p>Access can be revoked through Google Account
 security settings.</p>
-<p>Privacy support: This is a private-use application. No third-party user privacy information is used. No public support service is provided.</p>
+<p>Privacy support: This is a private-use application. No third-party privacy information is used. No public support service is provided.</p>
 <p><a href="https://github.com/Zalmanon/crunchy-ops-info/wiki/Personal-Data-Utilities">Personal Data Utilities</a></p>
